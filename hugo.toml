@@ -1,0 +1,28 @@
+baseURL = "https://wemjem.com/"
+languageCode = "en-us"
+title = "WEMJEM INC - Licensed Electrician"
+theme = "wemjem"
+
+[params]
+  author = "WEMJEM INC"
+  businessName = "WEMJEM INC"
+  phone = "561-537-9405"
+  phoneRaw = "+15615379405"
+  email = "info@wemjem.com"
+  address = "Coral Springs, FL"
+  latitude = "26.2744"
+  longitude = "-80.2553"
+  yearsInBusiness = "2009"
+  ratingValue = "4.9"
+  ratingCount = "150"
+
+[outputs]
+  home = ["HTML", "JSON"]
+
+[minify]
+  minifyOutput = true
+
+[build]
+  writeStats = true
+
+ignoreLogs = ["warning-goldmark-raw-html"]

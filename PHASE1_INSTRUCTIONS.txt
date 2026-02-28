@@ -1,0 +1,99 @@
+═══════════════════════════════════════════════════════════════
+PHASE 1: KEYWORD RESEARCH - EXECUTION INSTRUCTIONS
+═══════════════════════════════════════════════════════════════
+
+FILES CREATED:
+✓ C:\website\phase1_keyword_research.py (main script)
+✓ C:\website\requirements.txt (dependencies)
+✓ C:\website\KEY.env (your API key - keep private!)
+
+═══════════════════════════════════════════════════════════════
+SETUP (Run Once)
+═══════════════════════════════════════════════════════════════
+
+1. Install Python (if not already installed)
+   Download from: https://www.python.org/downloads/
+
+2. Open Command Prompt and navigate to C:\website:
+   cd C:\website
+
+3. Install required packages:
+   pip install -r requirements.txt
+
+═══════════════════════════════════════════════════════════════
+RUNNING THE SCRIPT
+═══════════════════════════════════════════════════════════════
+
+1. Open Command Prompt
+2. Navigate to C:\website:
+   cd C:\website
+
+3. Run the script:
+   python phase1_keyword_research.py
+
+4. The script will:
+   ✓ Read your API key from KEY.env
+   ✓ Query SEMrush API for "electrician Fort Lauderdale"
+   ✓ Apply filters (Volume 10+, KD 0-40, CPC $5+, 3+ words)
+   ✓ Display top 10 keywords by CPC
+   ✓ Save FULL results to: phase1_keywords_YYYYMMDD_HHMMSS.csv
+
+═══════════════════════════════════════════════════════════════
+WHAT THE SCRIPT DOES
+═══════════════════════════════════════════════════════════════
+
+Phase 1 Seed Keywords (Queried):
+- "electrician Fort Lauderdale"
+- "electrical services Fort Lauderdale"
+- "electrical contractor Fort Lauderdale"
+
+Filters Applied (from Document):
+- Min Search Volume: 10/month
+- Max Keyword Difficulty: 40
+- Min CPC: $5 (buyer intent indicator)
+- Min Word Count: 3 words (local long-tail)
+
+Output:
+- Shows top 10 keywords by CPC on screen
+- Saves complete CSV with ALL filtered keywords
+- Use top 5-10 for Phase 1 pillar pages
+
+═══════════════════════════════════════════════════════════════
+NEXT STEPS AFTER RUNNING
+═══════════════════════════════════════════════════════════════
+
+1. Open the CSV file (phase1_keywords_*.csv)
+2. Review the keywords - these are what customers actually search for
+3. The highest CPC keywords = highest buyer intent
+4. Select your top 5-10 keywords for Phase 1 pillar pages
+5. Create landing pages targeting these keywords
+
+═══════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+ERROR: "API key not found"
+→ Verify C:\website\KEY.env exists and has your API key
+
+ERROR: "ModuleNotFoundError: No module named 'requests'"
+→ Run: pip install -r requirements.txt
+
+ERROR: "Connection refused" or API errors
+→ Check your internet connection
+→ Verify API key is valid in SEMrush account
+→ Check if you have API credits remaining
+
+NO RESULTS / EMPTY CSV
+→ The seed keywords may have returned results that don't match filters
+→ This is normal - adjust filters or try different seed terms
+→ Can manually check SEMrush UI for reference
+
+═══════════════════════════════════════════════════════════════
+UNIT USAGE
+═══════════════════════════════════════════════════════════════
+
+Estimated units used:
+- 3 seed keyword queries × 100-150 units each ≈ 300-450 units
+- Remaining: ~49,550-49,700 units for future Phase 1 work
+
+═══════════════════════════════════════════════════════════════
